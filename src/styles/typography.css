@@ -1,0 +1,51 @@
+@import url('https://api.fontshare.com/v2/css?f[]=satoshi@900,700,500,400&f[]=clash-display@700,600,500&display=swap');
+
+:root {
+  /* Font Families */
+  --font-heading: 'Clash Display', 'Space Grotesk', system-ui, -apple-system, sans-serif;
+  --font-body: 'Satoshi', 'Inter', system-ui, -apple-system, sans-serif;
+  --font-numbers: 'Sora', system-ui, -apple-system, sans-serif;
+
+  /* Fluid Typography Scale (min, preferred, max) */
+  --text-xs: clamp(0.75rem, 0.7rem + 0.25vw, 0.875rem);
+  --text-sm: clamp(0.875rem, 0.8rem + 0.375vw, 1rem);
+  --text-base: clamp(1rem, 0.95rem + 0.25vw, 1.125rem);
+  --text-lg: clamp(1.125rem, 1.05rem + 0.375vw, 1.25rem);
+  --text-xl: clamp(1.25rem, 1.15rem + 0.5vw, 1.5rem);
+  --text-2xl: clamp(1.5rem, 1.3rem + 1vw, 2rem);
+  --text-3xl: clamp(2rem, 1.7rem + 1.5vw, 3rem);
+  --text-4xl: clamp(2.5rem, 2rem + 2.5vw, 4.5rem);
+  --text-5xl: clamp(3rem, 2.5rem + 4vw, 6rem);
+  --text-display: clamp(4rem, 3rem + 8vw, 10rem);
+
+  /* Font Weights */
+  --weight-light: 300;
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+  --weight-bold: 700;
+
+  /* Letter Spacing */
+  --ls-tight: -0.02em;
+  --ls-normal: 0em;
+  --ls-wide: 0.02em;
+  --ls-wider: 0.05em;
+}
+
+body {
+  font-family: var(--font-body);
+  font-size: var(--text-base);
+  font-weight: var(--weight-regular);
+  letter-spacing: var(--ls-normal);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+  font-weight: var(--weight-bold);
+  letter-spacing: var(--ls-tight);
+  line-height: 1.1;
+}
+
+.font-numbers {
+  font-family: var(--font-numbers);
+}

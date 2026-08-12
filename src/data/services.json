@@ -1,0 +1,30 @@
+[
+  {
+    "id": "01",
+    "title": "Creative Direction",
+    "slug": "creative-direction",
+    "description": "Visionary guidance that transforms ideas into cinematic realities.",
+    "features": ["Brand Identity", "Visual Storytelling", "Concept Development"]
+  },
+  {
+    "id": "02",
+    "title": "Experience Design",
+    "slug": "experience-design",
+    "description": "Crafting intuitive and immersive digital journeys for modern brands.",
+    "features": ["UI/UX Design", "Interaction Design", "Prototyping"]
+  },
+  {
+    "id": "03",
+    "title": "Motion Engineering",
+    "slug": "motion-engineering",
+    "description": "Breathing life into interfaces with high-performance animations.",
+    "features": ["GSAP & Framer Motion", "Canvas Animations", "SVG Morphing"]
+  },
+  {
+    "id": "04",
+    "title": "Tech Architecture",
+    "slug": "tech-architecture",
+    "description": "Building scalable and performance-optimized digital foundations.",
+    "features": ["React & TypeScript", "Cloudflare Deployment", "Performance Tuning"]
+  }
+]

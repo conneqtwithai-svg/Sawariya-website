@@ -1,0 +1,131 @@
+.container {
+  width: 110%;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  z-index: 10;
+  padding: px 0;
+  background: transparent;
+}
+
+.marqueeWrapper {
+  width: 100%;
+  display: flex;
+  overflow: hidden;
+  user-select: none;
+  position: relative;
+}
+
+/* First Strip: Black */
+.stripOne {
+  background: #000000;
+  height: 150px;
+  display: flex;
+  align-items: center;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+  position: relative;
+  z-index: 2;
+  overflow: hidden;
+}
+
+/* Second Strip: White, Rotated */
+.stripTwo {
+  background: #FFFFFF;
+  height: 150px;
+  display: flex;
+  align-items: center;
+  transform: rotate(-2deg);
+  margin-top: -15px; /* Slight overlap */
+  border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+  position: relative;
+  z-index: 3;
+  width: 140vw;
+  left: -10vw;
+  overflow: hidden;
+}
+
+.marqueeContent {
+  display: flex;
+  flex-direction: row;
+  white-space: nowrap;
+  will-change: transform;
+}
+
+.stripOne .marqueeContent {
+  animation: scrollLeftToRight 20s linear infinite;
+}
+
+.stripTwo .marqueeContent {
+  animation: scrollRightToLeft 20s linear infinite;
+}
+
+.marqueeWrapper:hover .marqueeContent {
+  animation-play-state: paused;
+}
+
+.text {
+  font-family: 'Satoshi', 'General Sans', 'Inter', sans-serif;
+  font-weight: 700;
+  text-transform: uppercase;
+  display: flex;
+  align-items: center;
+  padding: 0 30px;
+}
+
+.stripOne .text {
+  color: #FFFFFF;
+  font-size: 60px;
+  letter-spacing: 0.12em;
+}
+
+.stripTwo .text {
+  color: #000000;
+  font-size: 58px;
+  letter-spacing: 0.10em;
+}
+
+@keyframes scrollLeftToRight {
+  from {
+    transform: translate3d(-50%, 0, 0);
+  }
+  to {
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes scrollRightToLeft {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(-18%, 0, 0);
+  }
+}
+
+/* Responsive Overrides */
+@media (max-width: 1024px) {
+  .stripOne, .stripTwo {
+    height: 60px;
+  }
+  .stripOne .text {
+    font-size: 24px;
+  }
+  .stripTwo .text {
+    font-size: 22px;
+  }
+}
+
+@media (max-width: 768px) {
+  .stripOne, .stripTwo {
+    height: 52px;
+  }
+  .stripOne .text {
+    font-size: 18px;
+  }
+  .stripTwo .text {
+    font-size: 17px;
+  }
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "id": "project-01",
+    "title": "Quantum Leap",
+    "category": "Motion Design",
+    "year": "2024",
+    "image": "/images/portfolio/quantum-leap.jpg",
+    "link": "/portfolio/quantum-leap"
+  },
+  {
+    "id": "project-02",
+    "title": "Ether Flow",
+    "category": "Experience Design",
+    "year": "2023",
+    "image": "/images/portfolio/ether-flow.jpg",
+    "link": "/portfolio/ether-flow"
+  },
+  {
+    "id": "project-03",
+    "title": "Solaris Architecture",
+    "category": "Tech Architecture",
+    "year": "2024",
+    "image": "/images/portfolio/solaris.jpg",
+    "link": "/portfolio/solaris"
+  }
+]

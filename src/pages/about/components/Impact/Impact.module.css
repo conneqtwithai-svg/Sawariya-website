@@ -1,0 +1,79 @@
+.section {
+  padding: 120px 0;
+  background-color: #050505;
+  position: relative;
+}
+
+.container {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 40px;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 80px;
+}
+
+.title {
+  font-family: 'League Spartan', sans-serif;
+  font-size: 48px;
+  font-weight: 700;
+  color: #F5F5F5;
+  letter-spacing: -0.02em;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+}
+
+.card {
+  background: #1D1D1D;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 24px;
+  padding: 40px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  transition: all 0.4s ease;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  border-color: #4EA8FF;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+}
+
+.number {
+  font-family: 'League Spartan', sans-serif;
+  font-size: 56px;
+  font-weight: 800;
+  color: #4EA8FF;
+  line-height: 1;
+}
+
+.label {
+  font-family: 'Inter', sans-serif;
+  font-size: 16px;
+  color: rgba(255, 255, 255, 0.6);
+  line-height: 1.5;
+}
+
+@media (max-width: 1024px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+  .number {
+    font-size: 48px;
+  }
+}

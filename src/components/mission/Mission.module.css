@@ -1,0 +1,260 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=League+Spartan:wght@800;900&display=swap');
+
+.section {
+  position: relative;
+  width: 100%;
+  padding: 100px 0 160px;
+  background-color: #050505;
+  z-index: 10;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  overflow: hidden;
+}
+
+/* --- Marquee Heading --- */
+.marqueeContainer {
+  width: 100%;
+  height: 110px;
+  background-color: #FF3B30;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  white-space: nowrap;
+  position: relative;
+  margin-bottom: 80px;
+}
+
+.marqueeTrack {
+  display: flex;
+  align-items: center;
+}
+
+.marqueeText {
+  font-family: 'Bebas Neue', cursive;
+  font-size: clamp(90px, 8vw, 120px);
+  font-weight: 900;
+  color: #000000;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  padding: 0 20px;
+  line-height: 1;
+  display: inline-block;
+}
+
+/* --- Mission Card --- */
+.cardWrapper {
+  position: relative;
+  width: 90%;
+  max-width: 1450px;
+  z-index: 2;
+  display: flex;
+  justify-content: center;
+  perspective: 2000px;
+}
+
+.card {
+  width: 100%;
+  min-height: 520px;
+  background-color: #1F1F1F;
+  border-radius: 30px;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  box-shadow: 0 40px 100px rgba(0, 0, 0, 0.4);
+  padding: 80px;
+  display: flex;
+  gap: 60px;
+  position: relative;
+  overflow: hidden;
+}
+
+.leftSide {
+  flex: 0 0 45%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  overflow: visible;
+}
+
+.rightSide {
+  flex: 0 0 55%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+/* --- Futuristic SSE Logo Visual --- */
+.visualContainer {
+  position: relative;
+  width: 100%;
+  height: 700px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  perspective: 2000px;
+}
+
+.logoWrapper {
+  position: relative;
+  width: clamp(420px, 38vw, 480px);
+  height: clamp(420px, 38vw, 480px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 5;
+  transform-style: preserve-3d;
+  will-change: transform;
+}
+
+.logoMotionContainer {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  transform-style: preserve-3d;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.logoImage {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  background: linear-gradient(135deg, #5e5e5e 0%, #2a2a2a 45%, #3a3a3a 55%, #1a1a1a 100%);
+  mask-size: contain;
+  mask-repeat: no-repeat;
+  mask-position: center;
+  -webkit-mask-size: contain;
+  -webkit-mask-repeat: no-repeat;
+  -webkit-mask-position: center;
+  /* Simulating bevel and depth */
+  box-shadow: inset 0 0 10px rgba(255,255,255,0.05);
+  filter: drop-shadow(0 10px 20px rgba(0,0,0,0.4));
+}
+
+.logoHighlight {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    105deg,
+    transparent 30%,
+    rgba(255, 255, 255, 0.08) 45%,
+    rgba(255, 255, 255, 0.15) 50%,
+    rgba(255, 255, 255, 0.08) 55%,
+    transparent 70%
+  );
+  mask-size: contain;
+  mask-repeat: no-repeat;
+  mask-position: center;
+  -webkit-mask-size: contain;
+  -webkit-mask-repeat: no-repeat;
+  -webkit-mask-position: center;
+  pointer-events: none;
+  z-index: 10;
+  mix-blend-mode: overlay;
+  animation: slowHighlight 8s infinite linear;
+}
+
+.logoShadow {
+  position: absolute;
+  bottom: -60px;
+  width: clamp(380px, 32vw, 440px);
+  height: 100px;
+  background: radial-gradient(ellipse at center, rgba(39, 49, 67, 0.25) 0%, transparent 70%);
+  filter: blur(70px);
+  z-index: 1;
+  pointer-events: none;
+}
+
+/* --- Typography (Locked as per instructions) --- */
+.cardHeading {
+  font-family: 'Curve Retro', sans-serif;
+  font-size: clamp(32px, 4vw, 56px);
+  font-weight: 900;
+  color: #FFFFFF;
+  line-height: 1.1;
+  margin-bottom: 40px;
+  text-transform: uppercase;
+}
+
+.paragraph {
+  font-family: var(--font-body);
+  font-size: 20px;
+  color: #D8D8D8;
+  line-height: 1.9;
+  margin-bottom: 24px;
+}
+
+.paragraph:last-child {
+  margin-bottom: 0;
+}
+
+.highlight {
+  color: #FFFFFF;
+  font-weight: 700;
+}
+
+/* --- Mission Network Graphic / Digital Architecture --- */
+.architectureContainer {
+  position: absolute;
+  bottom: 6%;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100%;
+  max-width: 440px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  pointer-events: none;
+  z-index: 2;
+}
+
+@media (max-width: 992px) {
+  .architectureContainer {
+    bottom: 2%;
+    max-width: 320px;
+  }
+}
+
+@media (max-width: 600px) {
+  .architectureContainer {
+    display: none;
+  }
+}
+
+/* --- Responsiveness --- */
+@media (max-width: 1200px) {
+  .card {
+    gap: 40px;
+    padding: 60px;
+  }
+  .leftSide { flex: 0 0 40%; }
+  .rightSide { flex: 0 0 60%; }
+}
+
+@media (max-width: 992px) {
+  .card {
+    flex-direction: column;
+    height: auto;
+    padding: 40px;
+    align-items: center;
+    text-align: center;
+  }
+  .leftSide { width: 100%; margin-bottom: 80px; }
+  .rightSide { width: 100%; }
+  .marqueeText { font-size: 60px; }
+  .marqueeContainer { height: 80px; }
+  .logoWrapper { width: 340px; height: 340px; }
+  .logoShadow { width: 300px; }
+}
+
+@media (max-width: 768px) {
+  .section { padding: 60px 0 100px; }
+  .marqueeText { font-size: 48px; }
+  .marqueeContainer { height: 70px; margin-bottom: 40px; }
+  .card { padding: 30px; }
+  .cardHeading { font-size: 32px; }
+  .paragraph { font-size: 17px; }
+  .logoWrapper { width: 260px; height: 260px; }
+  .logoShadow { width: 220px; }
+}

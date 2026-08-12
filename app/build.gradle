@@ -1,0 +1,20 @@
+plugins {
+    id 'base'
+}
+
+// Optional: Link Gradle build to your npm build
+task buildWebsite(type: Exec) {
+    workingDir '..'
+    inputs.dir('../src')
+    inputs.file('../package.json')
+    outputs.dir('../dist')
+    
+    // Check if windows or unix
+    if (System.getProperty('os.name').toLowerCase().contains('windows')) {
+        commandLine 'cmd', '/c', 'npm run build'
+    } else {
+        commandLine 'npm', 'run', 'build'
+    }
+}
+
+build.dependsOn buildWebsite

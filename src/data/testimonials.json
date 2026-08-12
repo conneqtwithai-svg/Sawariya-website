@@ -1,0 +1,18 @@
+[
+  {
+    "id": "t-01",
+    "name": "Sarah Jenkins",
+    "role": "CTO",
+    "company": "Vortex Systems",
+    "content": "SSE transformed our digital presence into something truly cinematic. Their attention to motion and detail is unparalleled.",
+    "image": "/images/testimonials/sarah.jpg"
+  },
+  {
+    "id": "t-02",
+    "name": "David Chen",
+    "role": "Founder",
+    "company": "Luminal",
+    "content": "The performance and smoothness of the site they built for us exceeded all expectations. A truly premium experience.",
+    "image": "/images/testimonials/david.jpg"
+  }
+]

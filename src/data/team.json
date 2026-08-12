@@ -1,0 +1,24 @@
+[
+  {
+    "id": "member-01",
+    "name": "Aryan Sharma",
+    "role": "Lead Architect",
+    "image": "/images/team/aryan.jpg",
+    "bio": "Visionary architect with a passion for cinematic digital experiences.",
+    "socials": [
+      { "platform": "LinkedIn", "url": "#" },
+      { "platform": "Twitter", "url": "#" }
+    ]
+  },
+  {
+    "id": "member-02",
+    "name": "Vikram Singh",
+    "role": "Motion Engineer",
+    "image": "/images/team/vikram.jpg",
+    "bio": "Expert in high-performance animations and interaction design.",
+    "socials": [
+      { "platform": "LinkedIn", "url": "#" },
+      { "platform": "Behance", "url": "#" }
+    ]
+  }
+]

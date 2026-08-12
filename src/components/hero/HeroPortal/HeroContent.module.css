@@ -1,0 +1,126 @@
+.container {
+  position: absolute;
+  top: 130px;
+  left: 78px;
+  max-width: 850px;
+  width: 40%;
+  z-index: 20;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  pointer-events: none;
+}
+
+.heading {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.line {
+  font-family: 'Hiragoni Sans', 'General Sans', 'Satoshi', 'Inter', sans-serif;
+  font-weight: 1000;
+  text-transform: uppercase;
+  letter-spacing: -0.06em;
+  line-height: 0.88;
+  color: #FFFFFF;
+  font-size: clamp(54px, 6vw, 94px);
+  display: block;
+}
+
+.gradient {
+  background: linear-gradient(180deg, #A9C8FF 0%, #5EA8FF 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  filter: drop-shadow(0 0 15px rgba(94, 168, 255, 0.3));
+}
+
+.description {
+  margin-top: 88px;
+  max-width: 660px;
+  font-family: 'Inter', sans-serif;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 1.7;
+  color: rgba(255, 255, 255, 0.72);
+  text-align: left;
+}
+
+.buttonGroup {
+  margin-top: 40px;
+  display: flex;
+  gap: 24px;
+  pointer-events: auto;
+}
+
+.primaryButton {
+  height: 56px;
+  padding: 0 36px;
+  background: #FFFFFF;
+  color: #000000;
+  border: none;
+  border-radius: 999px;
+  font-family: 'Inter', sans-serif;
+  font-weight: 600;
+  font-size: 16px;
+  cursor: pointer;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  transition: box-shadow 0.3s ease;
+}
+
+.primaryButton:hover {
+  box-shadow: 0 8px 30px rgba(255, 255, 255, 0.2);
+}
+
+.secondaryButton {
+  height: 56px;
+  padding: 0 36px;
+  background: transparent;
+  color: #FFFFFF;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 999px;
+  font-family: 'Inter', sans-serif;
+  font-weight: 500;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+/* Tablet Overrides */
+@media (max-width: 1024px) {
+  .line {
+    font-size: 40px;
+  }
+}
+
+/* Mobile Overrides */
+@media (max-width: 768px) {
+  .container {
+    top: 110px;
+    left: 48px;
+    width: 85%;
+    max-width: none;
+  }
+
+  .line {
+    font-size: 19px;
+  }
+
+  .description {
+    font-size: 16px;
+    margin-top: 24px;
+  }
+
+  .buttonGroup {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+    margin-top: 32px;
+  }
+
+  .primaryButton, .secondaryButton {
+    width: 100%;
+    max-width: 280px;
+  }
+}

@@ -1,0 +1,79 @@
+.card {
+  width: 280px;
+  min-width: 280px;
+  max-width: 280px;
+  flex: 0 0 280px;
+
+  overflow: hidden;
+  box-sizing: border-box;
+
+  display: flex;
+  flex-direction: column;
+  background: transparent;
+  cursor: pointer;
+
+  transition: transform 0.3s cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+/* Very subtle effect: cards toward the "center" of their own focus could be 0,
+   but per instructions we apply it generally as a side-card feel.
+   Since the ribbon loops, we keep it consistent. */
+
+.imageBox {
+  width: 280px;
+  min-width: 280px;
+  max-width: 280px;
+  height: 340px;
+
+  position: relative;
+  overflow: hidden;
+  box-sizing: border-box;
+
+  background: #1a1a1a;
+}
+
+.image {
+  width: 100% !important;
+  height: 100% !important;
+  max-width: 100% !important;
+  min-width: 0 !important;
+
+  display: block;
+  object-fit: cover;
+  object-position: center;
+
+  box-sizing: border-box;
+}
+
+.content {
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.year {
+  font-family: 'Inter', sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  color: #222324;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.title {
+  font-family: 'League Spartan', sans-serif;
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.2;
+  color: #242424;
+  margin: 0;
+}
+
+.description {
+  font-family: 'Inter', sans-serif;
+  font-size: 14px;
+  line-height: 1.5;
+  color: #242424;
+  margin: 0;
+}
