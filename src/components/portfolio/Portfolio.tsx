@@ -1,11 +1,11 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import styles from './Portfolio.module.css';
-import celloraImage from '../../components/portfolio/cellora.png';
+import celloraImage from "./Cellora.png";
 import imgImage from '../../components/portfolio/img.png';
-import aivedioImage from '../../components/portfolio/aivedio.png';
-import erpImage from '../../components/portfolio/erp.png';
-import aiautomationImage from '../../components/portfolio/aiautomation.png';
+import aivedioImage from "./Aivedio.png";
+import erpImage from "./ERP.png";
+import aiautomationImage from "./Aiautomation.png";
 import premiumImage from '../../components/portfolio/premium.png';
 
 interface Project {

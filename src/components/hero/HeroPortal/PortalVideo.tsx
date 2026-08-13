@@ -3,7 +3,7 @@ import styles from './HeroPortal.module.css';
 
 // Importing the video asset.
 // Note: Ensure intro.mp4 or intro.webm exists in src/assets/videos/
-import videoAsset from '../../../assets/videos/introo.mp4';
+import videoAsset from "../../../assets/videos/INTROO.mp4";
 
 export const PortalVideo: React.FC = () => {
   const [isLoaded, setIsLoaded] = useState(false);
