@@ -1,10 +1,10 @@
 import React, { useRef } from 'react';
 import { motion, useScroll, useTransform, useSpring } from 'framer-motion';
 import styles from './Process.module.css';
-import strategyImage from './strategy.png';
-import designImage from '../../components/process/design.png';
-import developmentImage from '../../components/process/development.png';
-import testingImage from'../../components/process/testing.png';
+import strategyImage from './Strategy.png';
+import designImage from './Design.png';
+import developmentImage from './Development.png';
+import testingImage from './Testing.png';
 interface ProcessStep {
   number: string;
   title: string;

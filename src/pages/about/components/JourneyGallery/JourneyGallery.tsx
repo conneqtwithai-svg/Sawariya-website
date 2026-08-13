@@ -4,15 +4,15 @@ import { Draggable } from 'gsap/Draggable';
 import { InertiaPlugin } from 'gsap/InertiaPlugin';
 import { JourneyCard } from './JourneyCard';
 import styles from './JourneyGallery.module.css';
-import airtel from "./Journeyimages/airtel.png";
-import enterprise from "./Journeyimages/enterprise.png";
-import railtel from "./Journeyimages/railtel.png";
-import bacl from "./Journeyimages/bacl.png";
-import custom from "./Journeyimages/custom.png";
-import ai from "./Journeyimages/ai.png";
-import saas from "./Journeyimages/saas.png";
-import automation from "./Journeyimages/automation.png";
-import agent from "./Journeyimages/agent.png";
+import airtel from './Journeyimages/Airtel.png';
+import enterprise from './Journeyimages/Enterprise.png';
+import railtel from './Journeyimages/Railtel.png';
+import bacl from './Journeyimages/Bacl.png';
+import custom from './Journeyimages/custom.png';
+import ai from './Journeyimages/ai.png';
+import saas from './Journeyimages/saas.png';
+import automation from './Journeyimages/automation.png';
+import agent from './Journeyimages/agent.png';
 // Register GSAP plugins
 gsap.registerPlugin(Draggable, InertiaPlugin);
 
