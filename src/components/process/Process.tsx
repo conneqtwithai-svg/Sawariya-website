@@ -1,7 +1,7 @@
 import React, { useRef } from 'react';
 import { motion, useScroll, useTransform, useSpring } from 'framer-motion';
 import styles from './Process.module.css';
-import strategyImage from '../../components/process/strategy.png';
+import strategyImage from './strategy.png';
 import designImage from '../../components/process/design.png';
 import developmentImage from '../../components/process/development.png';
 import testingImage from'../../components/process/testing.png';
