@@ -1,5 +1,5 @@
 import React from 'react';
-import { motion } from 'framer-motion';
+import { motion, type Variants } from 'framer-motion';
 import styles from './HeroContent.module.css';
 
 /**
@@ -8,7 +8,7 @@ import styles from './HeroContent.module.css';
  * Aligned to the left side of the cinematic portal.
  */
 export const HeroContent: React.FC = () => {
-  const containerVariants = {
+  const containerVariants: Variants = {
     hidden: { opacity: 0 },
     visible: {
       opacity: 1,
@@ -19,7 +19,7 @@ export const HeroContent: React.FC = () => {
     },
   };
 
-  const lineVariants = {
+  const lineVariants: Variants = {
     hidden: { opacity: 0, y: 30 },
     visible: {
       opacity: 1,
@@ -31,7 +31,7 @@ export const HeroContent: React.FC = () => {
     },
   };
 
-  const fadeUpVariants = {
+  const fadeUpVariants: Variants = {
     hidden: { opacity: 0, y: 30 },
     visible: (delay: number) => ({
       opacity: 1,

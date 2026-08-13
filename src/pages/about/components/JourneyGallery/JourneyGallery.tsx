@@ -257,7 +257,9 @@ function horizontalLoop(items: HTMLElement[], config: any) {
   tl.progress(1, true).progress(0, true);
 
   if (config.reversed) {
-    tl.vars.onReverseComplete();
+    if (tl.vars.onReverseComplete) {
+      tl.vars.onReverseComplete();
+    }
     tl.reverse();
   }
 if (config.draggable && typeof Draggable !== "undefined") {

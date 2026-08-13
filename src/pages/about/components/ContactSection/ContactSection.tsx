@@ -1,17 +1,14 @@
 import React, { useState, useRef } from 'react';
-import { motion, AnimatePresence } from 'framer-motion';
+import { motion, type Variants } from 'framer-motion';
 import {
   MapPin,
-  Phone,
   Mail,
-  Send,
   CheckCircle2,
   Upload,
   Lock,
   MessageSquare,
   ArrowRight,
   Zap,
-  Shield,
   Clock
 } from 'lucide-react';
 import styles from './ContactSection.module.css';
@@ -76,8 +73,8 @@ export const ContactSection: React.FC = () => {
   };
 
   const handleFileSelect = (e: React.ChangeEvent<HTMLInputElement>) => {
-    if (e.target.files && e.target.files[0]) {
-      setFormData(prev => ({ ...prev, file: e.target.files[0] }));
+    if (e.target.files && e.target.files.length > 0) {
+      setFormData(prev => ({ ...prev, file: e.target.files![0] }));
     }
   };
 
@@ -99,7 +96,7 @@ export const ContactSection: React.FC = () => {
     }
   };
 
-  const itemVariants = {
+  const itemVariants: Variants = {
     hidden: { opacity: 0, y: 30 },
     visible: {
       opacity: 1,

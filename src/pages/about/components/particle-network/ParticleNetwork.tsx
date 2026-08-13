@@ -1,4 +1,4 @@
-import React, { useEffect, useRef, useMemo } from "react";
+import React, { useEffect, useRef } from "react";
 import { useScroll, useSpring } from "framer-motion";
 import styles from "./ParticleNetwork.module.css";
 interface NodeState {
@@ -142,7 +142,7 @@ export const ParticleNetwork: React.FC = () => {
 
       // --- STATE B GENERATION (Distributed Clusters) ---
       const clusterCount = isMobile ? 4 : 8;
-      const clusters = [];
+      const clusters: { x: number; y: number }[] = [];
       const areaStartX = width * (isMobile ? 0.1 : 0.55);
       const areaWidth = width * (isMobile ? 0.8 : 0.4);
 

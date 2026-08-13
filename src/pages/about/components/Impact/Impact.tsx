@@ -1,5 +1,5 @@
-import React, { useEffect, useState } from 'react';
-import { motion, useSpring, useTransform, animate } from 'framer-motion';
+import React, { useState } from 'react';
+import { motion, animate } from 'framer-motion';
 import styles from './Impact.module.css';
 
 interface CounterProps {

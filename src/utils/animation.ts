@@ -1,4 +1,4 @@
-import { Variants } from 'framer-motion';
+import type { Variants } from 'framer-motion';
 
 export const splitText = (text: string) => {
   return text.split('').map((char) => (char === ' ' ? '\u00A0' : char));

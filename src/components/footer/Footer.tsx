@@ -1,5 +1,5 @@
 import React from 'react';
-import { motion } from 'framer-motion';
+import { motion, type Variants } from 'framer-motion';
 import {
   Linkedin,
   Github,
@@ -12,7 +12,7 @@ import SSELogo from "../../assets/images/SSEWHITE.svg";
 export const Footer: React.FC = () => {
   const displayYear = 2026;
 
-  const containerVariants = {
+  const containerVariants: Variants = {
     hidden: { opacity: 0, y: 20 },
     visible: {
       opacity: 1,
