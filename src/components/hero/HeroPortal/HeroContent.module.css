@@ -14,6 +14,7 @@
 .heading {
   display: flex;
   flex-direction: column;
+  margin-top: -25px;
   align-items: flex-start;
 }
 
@@ -37,18 +38,18 @@
 }
 
 .description {
-  margin-top: 88px;
+  margin-top: 30px;
   max-width: 660px;
   font-family: 'Inter', sans-serif;
   font-weight: 400;
   font-size: 20px;
-  line-height: 1.7;
+  line-height: 1.2;
   color: rgba(255, 255, 255, 0.72);
   text-align: left;
 }
 
 .buttonGroup {
-  margin-top: 40px;
+  margin-top: 10px;
   display: flex;
   gap: 24px;
   pointer-events: auto;
