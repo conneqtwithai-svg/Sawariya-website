@@ -111,7 +111,7 @@ export const Footer: React.FC = () => {
             <h4 className={styles.colHeading}>Resources</h4>
 
             <div className={styles.linkList}>
-              <Link to="/privacy" className={styles.footerLink}>Privacy Policy</Link>
+              <Link to="/privacy-policy" className={styles.footerLink}>Privacy Policy</Link>
               <Link to="/terms" className={styles.footerLink}>Terms</Link>
               <Link to="/cookies" className={styles.footerLink}>Cookies</Link>
               <Link to="/support" className={styles.footerLink}>Support</Link>

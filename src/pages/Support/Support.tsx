@@ -14,35 +14,35 @@ const Support: React.FC = () => {
       title: 'General Support',
       desc: 'Have a question about our platform or services? Our team is here to guide you.',
       cta: 'Contact Support',
-      link: 'mailto:contact@shrisawariyaenterprises.com'
+      link: 'mailto:shrisawariyaenterprises25@gmail.com'
     },
     {
       icon: <Briefcase size={32} />,
       title: 'Project Support',
       desc: 'Already working with us? Get technical assistance or updates on your active project.',
       cta: 'Get Assistance',
-      link: 'mailto:contact@shrisawariyaenterprises.com'
+      link: 'mailto:shrisawariyaenterprises25@gmail.com'
     },
     {
       icon: <Terminal size={32} />,
       title: 'Technical Support',
       desc: 'Facing technical hurdles or integration issues? Our engineers are ready to help.',
       cta: 'Open Ticket',
-      link: 'mailto:contact@shrisawariyaenterprises.com'
+      link: 'mailto:shrisawariyaenterprises25@gmail.com'
     },
     {
       icon: <Shield size={32} />,
       title: 'SaaS Support',
       desc: 'Inquiries regarding our Enterprise SaaS solutions and platform stability.',
       cta: 'View Status',
-      link: 'mailto:contact@shrisawariyaenterprises.com'
+      link: 'mailto:shrisawariyaenterprises25@gmail.com'
     },
     {
       icon: <Globe size={32} />,
       title: 'Website Support',
       desc: 'Report issues related to our digital presence or web accessibility.',
       cta: 'Report Issue',
-      link: 'mailto:contact@shrisawariyaenterprises.com'
+      link: 'mailto:shrisawariyaenterprises25@gmail.com'
     },
     {
       icon: <HelpCircle size={32} />,
@@ -80,7 +80,7 @@ const Support: React.FC = () => {
     },
     {
       q: 'How can I contact your team?',
-      a: 'The best way is via email at contact@shrisawariyaenterprises.com or by filling out the contact form on our homepage.'
+      a: 'The best way is via email at shrisawariyaenterprises25@gmail.com or by filling out the contact form on our homepage.'
     }
   ];
 
@@ -114,40 +114,43 @@ const Support: React.FC = () => {
           </motion.p>
         </header>
 
-        <div className={styles.cardsGrid}>
-          {supportCards.map((card, index) => (
-            <motion.div
-              key={card.title}
-              initial={{ opacity: 0, y: 30 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              transition={{ delay: index * 0.1 }}
-              viewport={{ once: true }}
-              className={styles.card}
-            >
-              <div className={styles.iconWrapper}>
-                {card.icon}
-              </div>
-              <h3>{card.title}</h3>
-              <p>{card.desc}</p>
-              <a
-                href={card.link}
-                className={styles.cardCTA}
-                onClick={(e) => {
-                  if (card.link.startsWith('/#')) {
-                    e.preventDefault();
-                    // Custom handling for hash links if needed,
-                    // but standard anchor works for cross-page if handled by Router
-                    window.location.href = card.link;
-                  }
-                }}
-              >
-                {card.cta}
-              </a>
-            </motion.div>
-          ))}
-        </div>
+        <div className={styles.divider} />
 
-        <section className={styles.faqSection}>
+        <section className={styles.section}>
+          <h2>Contact Channels</h2>
+          <div className={styles.channelsGrid}>
+            {supportCards.map((card, index) => (
+              <motion.div
+                key={card.title}
+                initial={{ opacity: 0, y: 20 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                transition={{ delay: index * 0.1 }}
+                viewport={{ once: true }}
+                className={styles.channelItem}
+              >
+                <div className={styles.iconWrapper}>
+                  {card.icon}
+                </div>
+                <h3>{card.title}</h3>
+                <p>{card.desc}</p>
+                <a
+                  href={card.link}
+                  className={styles.channelCTA}
+                  onClick={(e) => {
+                    if (card.link.startsWith('/#')) {
+                      e.preventDefault();
+                      window.location.href = card.link;
+                    }
+                  }}
+                >
+                  {card.cta} →
+                </a>
+              </motion.div>
+            ))}
+          </div>
+        </section>
+
+        <section className={styles.section}>
           <h2>Frequently Asked Questions</h2>
           <div className={styles.faqList}>
             {faqs.map((faq, index) => (
@@ -159,8 +162,9 @@ const Support: React.FC = () => {
                   {faq.q}
                   <motion.div
                     animate={{ rotate: openFaq === index ? 180 : 0 }}
+                    transition={{ duration: 0.3, ease: [0.16, 1, 0.3, 1] }}
                   >
-                    <ChevronDown size={20} />
+                    <ChevronDown size={24} />
                   </motion.div>
                 </button>
                 <AnimatePresence>
@@ -169,9 +173,19 @@ const Support: React.FC = () => {
                       initial={{ height: 0, opacity: 0 }}
                       animate={{ height: 'auto', opacity: 1 }}
                       exit={{ height: 0, opacity: 0 }}
-                      className={styles.faqContent}
+                      transition={{ duration: 0.4, ease: [0.16, 1, 0.3, 1] }}
+                      style={{ overflow: 'hidden' }}
                     >
-                      {faq.a}
+                      <div className={styles.faqContent}>
+                        {faq.a}
+                        {faq.q.includes('contact') && (
+                          <div style={{ marginTop: '1rem' }}>
+                            <a href="mailto:shrisawariyaenterprises25@gmail.com" className={styles.emailLink}>
+                              shrisawariyaenterprises25@gmail.com
+                            </a>
+                          </div>
+                        )}
+                      </div>
                     </motion.div>
                   )}
                 </AnimatePresence>
@@ -179,6 +193,7 @@ const Support: React.FC = () => {
             ))}
           </div>
         </section>
+
       </main>
       <Footer />
     </div>

@@ -2,8 +2,8 @@
   background-color: #000;
   color: #fff;
   min-height: 100vh;
-  padding-top: 100px;
-  padding-bottom: 100px;
+  padding-top: 140px;
+  padding-bottom: 120px;
   font-family: inherit;
 }
 
@@ -14,96 +14,147 @@
 }
 
 .header {
-  margin-bottom: 4rem;
-  text-align: center;
+  margin-bottom: 60px;
 }
 
 .label {
   color: #007bff;
   font-size: 0.8rem;
   font-weight: 600;
-  letter-spacing: 0.2rem;
+  letter-spacing: 0.3rem;
   text-transform: uppercase;
-  margin-bottom: 1rem;
+  margin-bottom: 1.5rem;
   display: block;
 }
 
 .title {
-  font-size: 3.5rem;
-  font-weight: 700;
+  font-size: clamp(36px, 6vw, 76px);
+  font: "Bebas Neue", sans-serif;
+  text-transform: uppercase;
+  font-weight: 900;
+  style: normal;
   margin-bottom: 1.5rem;
-  background: linear-gradient(to bottom, #fff, #888);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
+  color: #ffffff;
+  letter-spacing: -0.03em;
+  line-height: 1;
 }
 
 .meta {
-  font-size: 0.9rem;
+  font-size: 1rem;
   color: rgba(255, 255, 255, 0.4);
+  margin-bottom: 2rem;
+}
+
+.divider {
+  height: 1px;
+  width: 100%;
+  background: rgba(255, 255, 255, 0.1);
+  margin-bottom: -10px;
 }
 
 .content {
   display: flex;
   flex-direction: column;
-  gap: 3rem;
 }
 
 .section {
-  background: rgba(255, 255, 255, 0.02);
-  border: 1px solid rgba(255, 255, 255, 0.05);
-  backdrop-filter: blur(10px);
-  padding: 2.5rem;
-  border-radius: 1.5rem;
+  padding: 64px 0;
+}
+
+.sectionHeader {
+  display: flex;
+  align-items: baseline;
+  gap: 1.5rem;
+  margin-bottom: 24px;
+}
+
+.sectionNumber {
+  color: #007bff;
+  font-size: 3rem;
+  font-weight: 700;
+  font-family: 'JetBrains Mono', monospace;
+  opacity: 0.8;
 }
 
 .section h2 {
-  font-size: 1.75rem;
-  margin-bottom: 1.5rem;
-  color: #fff;
+  font-size: clamp(28px, 3vw, 40px);
+  font-weight: 1000;
+  font-family: 'Bebas Neue', sans-serif;
+  color: #ffffff;
+  margin: 0;
+  letter-spacing: 0.02em;
+  line-height: -1.1;
 }
 
 .section p {
   line-height: 1.8;
-  color: rgba(255, 255, 255, 0.7);
-  margin-bottom: 1rem;
+  color: rgba(255, 255, 255, 0.68);
+  font-size: 1.125rem;
+  margin-bottom: 24px;
 }
 
-.cookieTypes {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-  gap: 1.5rem;
+.tableWrapper {
+  overflow-x: auto;
   margin: 2rem 0;
 }
 
-.cookieCard {
-  background: rgba(255, 255, 255, 0.03);
-  padding: 1.5rem;
-  border-radius: 1rem;
-  border: 1px solid rgba(255, 255, 255, 0.05);
-  text-align: center;
+.cookieTable {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 1rem;
+  text-align: left;
 }
 
-.cookieCard h3 {
-  color: #007bff;
-  margin-bottom: 0.5rem;
+.cookieTable th {
+  padding: 1rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+  color: #fff;
+  font-weight: 600;
+}
+
+.cookieTable td {
+  padding: 1rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  color: rgba(255, 255, 255, 0.68);
 }
 
 .emailLink {
   color: #007bff;
   text-decoration: none;
-  border-bottom: 1px solid transparent;
-  transition: border-color 0.3s ease;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  position: relative;
+  display: inline-block;
 }
 
-.emailLink:hover {
-  border-color: #007bff;
+.emailLink::after {
+  content: '';
+  position: absolute;
+  width: 100%;
+  height: 1px;
+  bottom: -2px;
+  left: 0;
+  background-color: #007bff;
+  transform: scaleX(0);
+  transform-origin: bottom right;
+  transition: transform 0.4s cubic-bezier(0.19, 1, 0.22, 1);
+}
+
+.emailLink:hover::after {
+  transform: scaleX(1);
+  transform-origin: bottom left;
 }
 
 @media (max-width: 768px) {
-  .title {
-    font-size: 2.5rem;
+  .page {
+    padding-top: 100px;
+  }
+  .sectionHeader {
+    flex-direction: column;
+    gap: 0.5rem;
   }
   .section {
-    padding: 1.5rem;
+    padding: 40px 0;
   }
 }
+

@@ -2,24 +2,25 @@
   background-color: #000;
   color: #fff;
   min-height: 100vh;
-  padding-top: 120px;
-  padding-bottom: 100px;
+  padding-top: 140px;
+  padding-bottom: 120px;
+  font-family: inherit;
 }
 
 .container {
-  max-width: 1200px;
+  max-width: 900px;
   margin: 0 auto;
   padding: 0 2rem;
 }
 
 .header {
-  text-align: center;
-  margin-bottom: 5rem;
+  margin-bottom: 60px;
+  text-align: left;
 }
 
 .label {
   color: #007bff;
-  font-size: 0.9rem;
+  font-size: 0.8rem;
   font-weight: 600;
   letter-spacing: 0.3rem;
   text-transform: uppercase;
@@ -28,109 +29,109 @@
 }
 
 .title {
-  font-size: 4.5rem;
+  font-size: clamp(48px, 6vw, 76px);
+  font: "Bebas Neue", sans-serif;
+  text-transform: uppercase;
   font-weight: 800;
   margin-bottom: 1.5rem;
-  background: linear-gradient(to bottom, #fff, #888);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
+  color: #fff;
+  letter-spacing: -0.03em;
+  line-height: 1;
 }
 
 .subtitle {
-  font-size: 1.5rem;
+  font-size: 1.25rem;
   color: rgba(255, 255, 255, 0.6);
   max-width: 700px;
-  margin: 0 auto;
+  line-height: 1.6;
 }
 
-.cardsGrid {
+.divider {
+  height: -10px;
+  width: 100%;
+  background: rgba(255, 255, 255, 0.1);
+  margin-bottom: 80px;
+}
+
+.section {
+  padding: 60px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.section:last-child {
+  border-bottom: none;
+}
+
+.section h2 {
+  font-size: clamp(28px, 3vw, 40px);
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 40px;
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+}
+
+.channelsGrid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
-  gap: 2rem;
-  margin-bottom: 6rem;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
 }
 
-.card {
-  background: rgba(255, 255, 255, 0.03);
-  border: 1px solid rgba(255, 255, 255, 0.05);
-  backdrop-filter: blur(20px);
-  padding: 3rem;
-  border-radius: 2rem;
-  text-align: center;
-  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+.channelItem {
   display: flex;
   flex-direction: column;
-  align-items: center;
-  gap: 1.5rem;
-}
-
-.card:hover {
-  transform: translateY(-10px);
-  border-color: rgba(0, 123, 255, 0.3);
-  background: rgba(255, 255, 255, 0.05);
+  gap: 1rem;
 }
 
 .iconWrapper {
-  width: 64px;
-  height: 64px;
-  background: rgba(0, 123, 255, 0.1);
-  border-radius: 1.25rem;
-  display: flex;
-  align-items: center;
-  justify-content: center;
   color: #007bff;
   margin-bottom: 0.5rem;
 }
 
-.card h3 {
-  font-size: 1.75rem;
-  font-weight: 700;
-}
-
-.card p {
-  color: rgba(255, 255, 255, 0.6);
-  line-height: 1.6;
-}
-
-.cardCTA {
-  margin-top: auto;
-  background: #fff;
-  color: #000;
-  padding: 0.75rem 2rem;
-  border-radius: 100px;
-  text-decoration: none;
+.channelItem h3 {
+  font-size: 1.5rem;
   font-weight: 600;
-  font-size: 0.9rem;
-  transition: all 0.3s ease;
-}
-
-.cardCTA:hover {
-  background: #007bff;
   color: #fff;
 }
 
-.faqSection {
-  max-width: 800px;
-  margin: 0 auto;
+.channelItem p {
+  color: rgba(255, 255, 255, 0.6);
+  line-height: 1.7;
+  font-size: 1.05rem;
 }
 
-.faqSection h2 {
-  font-size: 2.5rem;
-  text-align: center;
-  margin-bottom: 3rem;
+.channelCTA {
+  color: #007bff;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  transition: opacity 0.3s ease;
+  margin-top: 0.5rem;
+}
+
+.channelCTA:hover {
+  opacity: 0.8;
+}
+
+.faqList {
+  display: flex;
+  flex-direction: column;
 }
 
 .faqItem {
-  margin-bottom: 1rem;
-  border: 1px solid rgba(255, 255, 255, 0.05);
-  border-radius: 1.25rem;
-  overflow: hidden;
-  background: rgba(255, 255, 255, 0.02);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.faqItem:last-child {
+  border-bottom: none;
 }
 
 .faqHeader {
   width: 100%;
-  padding: 1.5rem 2rem;
+  padding: 2.5rem 0;
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -138,25 +139,61 @@
   border: none;
   color: #fff;
   cursor: pointer;
-  font-size: 1.1rem;
+  font-size: 1.25rem;
   font-weight: 600;
   text-align: left;
+  transition: color 0.3s ease;
+}
+
+.faqHeader:hover {
+  color: #007bff;
 }
 
 .faqContent {
-  padding: 0 2rem 1.5rem;
-  color: rgba(255, 255, 255, 0.6);
-  line-height: 1.7;
+  padding-bottom: 2.5rem;
+  color: rgba(255, 255, 255, 0.65);
+  line-height: 1.8;
+  font-size: 1.1rem;
+}
+
+.emailLink {
+  color: #007bff;
+  text-decoration: none;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  position: relative;
+  display: inline-block;
+}
+
+.emailLink::after {
+  content: '';
+  position: absolute;
+  width: 100%;
+  height: 1px;
+  bottom: -2px;
+  left: 0;
+  background-color: #007bff;
+  transform: scaleX(0);
+  transform-origin: bottom right;
+  transition: transform 0.4s cubic-bezier(0.19, 1, 0.22, 1);
+}
+
+.emailLink:hover::after {
+  transform: scaleX(1);
+  transform-origin: bottom left;
 }
 
 @media (max-width: 768px) {
-  .title {
-    font-size: 2.5rem;
+  .page {
+    padding-top: 100px;
   }
-  .subtitle {
+  .channelsGrid {
+    grid-template-columns: 1fr;
+    gap: 3rem;
+  }
+  .faqHeader {
     font-size: 1.1rem;
-  }
-  .card {
-    padding: 2rem;
+    padding: 2rem 0;
   }
 }
+
