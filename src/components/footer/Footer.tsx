@@ -1,5 +1,6 @@
 import React from 'react';
 import { motion, type Variants } from 'framer-motion';
+import { Link } from 'react-router-dom';
 import {
   Linkedin,
   Github,
@@ -67,10 +68,30 @@ export const Footer: React.FC = () => {
           <motion.div className={styles.linkCol} variants={itemVariants}>
             <h4 className={styles.colHeading}>Company</h4>
             <div className={styles.linkList}>
-              <a href="/about" className={styles.footerLink}>About</a>
-              <a href="#portfolio" className={styles.footerLink}>Portfolio</a>
-              <a href="#services" className={styles.footerLink}>Services</a>
-              <a href="#contact" className={styles.footerLink}>Contact</a>
+              <Link
+                to="/about"
+                className={styles.footerLink}
+              >
+                About
+              </Link>
+              <Link
+                to="/#portfolio"
+                className={styles.footerLink}
+              >
+                Portfolio
+              </Link>
+              <Link
+                to="/#services"
+                className={styles.footerLink}
+              >
+                Services
+              </Link>
+              <Link
+                to="/#contact"
+                className={styles.footerLink}
+              >
+                Contact
+              </Link>
             </div>
           </motion.div>
 
@@ -88,11 +109,12 @@ export const Footer: React.FC = () => {
           {/* Center Column 3: Resources */}
           <motion.div className={styles.linkCol} variants={itemVariants}>
             <h4 className={styles.colHeading}>Resources</h4>
+
             <div className={styles.linkList}>
-              <a href="/privacy" className={styles.footerLink}>Privacy Policy</a>
-              <a href="/terms" className={styles.footerLink}>Terms</a>
-              <a href="/cookies" className={styles.footerLink}>Cookies</a>
-              <a href="#" className={styles.footerLink}>Support</a>
+              <Link to="/privacy" className={styles.footerLink}>Privacy Policy</Link>
+              <Link to="/terms" className={styles.footerLink}>Terms</Link>
+              <Link to="/cookies" className={styles.footerLink}>Cookies</Link>
+              <Link to="/support" className={styles.footerLink}>Support</Link>
             </div>
           </motion.div>
 

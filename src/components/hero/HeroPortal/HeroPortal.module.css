@@ -104,7 +104,7 @@
   100% { transform: translateX(300%) skewX(-20deg); }
 }
 
-/* Content Safe Area - This now holds the HeroHeading as children */
+/* Content Safe Area */
 .content {
   position: relative;
   width: 100%;
@@ -121,7 +121,7 @@
   height: 100%;
   z-index: 1;
   overflow: hidden;
-  border-radius: inherit;
+  border-radius: 34px;
   background: rgba(0, 0, 0, 0.2);
 }
 
@@ -161,27 +161,54 @@
 @media (max-width: 1440px) {
   .wrapper {
     width: 94vw;
-    height: 82vh;
+    height: 75vh;
+    min-height: 600px;
   }
 }
 
 @media (max-width: 1024px) {
   .wrapper {
     width: 92vw;
-    height: auto;
-    min-height: 600px;
+    height: 70vh;
+    min-height: 550px;
   }
 }
 
 @media (max-width: 768px) {
   .container {
-    padding: 20px 16px;
+    padding: 0;
   }
   .wrapper {
-    width: 95vw;
+    width: 100%;
+    height: auto;
+    min-height: 580px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
     border-radius: 24px;
+    margin: 0;
+    overflow: hidden;
   }
-  .surface, .border, .thickness {
-    border-radius: 24px;
+  .edgeHighlight {
+    left: 24px;
+    right: 24px;
+  }
+  .video {
+    object-position: 75% center;
+  }
+}
+
+@media (max-width: 480px) {
+  .wrapper {
+    min-height: 540px;
+  }
+  .video {
+    object-position: 80% center;
+  }
+}
+
+@media (max-height: 700px) and (max-width: 768px) {
+  .wrapper {
+    min-height: 90vh;
   }
 }

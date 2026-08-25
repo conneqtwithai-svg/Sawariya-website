@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
+import { useNavigate, useLocation } from 'react-router-dom';
 import styles from './Navbar.module.css';
 import SSELogo from "../../assets/images/SSEWHITE.svg";
 /**
@@ -11,6 +12,8 @@ export const Navbar: React.FC = () => {
   const [isScrolled, setIsScrolled] = useState(false);
   const [activeItem, setActiveItem] = useState('Services');
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const navigate = useNavigate();
+  const location = useLocation();
 
   useEffect(() => {
     const handleScroll = () => {
@@ -30,10 +33,14 @@ export const Navbar: React.FC = () => {
   ];
 
   useEffect(() => {
-    if (window.location.pathname === '/about') {
+    if (location.pathname === '/about') {
       setActiveItem('About Us');
+    } else if (location.pathname === '/') {
+      // Default or based on hash
+    } else {
+      setActiveItem('');
     }
-  }, []);
+  }, [location.pathname]);
 
   const handleNavClick = (e: React.MouseEvent, href: string, label: string) => {
     setActiveItem(label);
@@ -42,12 +49,12 @@ export const Navbar: React.FC = () => {
     // If it's a cross-page link (like /about)
     if (href.startsWith('/') && !href.includes('#')) {
       e.preventDefault();
-      window.dispatchEvent(new CustomEvent('navigate', { detail: { path: href } }));
+      navigate(href);
     }
     // If it's a hash link on a different page (e.g. from /about to /#services)
-    else if (href.startsWith('/#') && window.location.pathname !== '/') {
+    else if (href.startsWith('/#') && location.pathname !== '/') {
       e.preventDefault();
-      window.dispatchEvent(new CustomEvent('navigate', { detail: { path: '/' } }));
+      navigate('/');
 
       // Delay to allow HomePage to mount before scrolling
       setTimeout(() => {

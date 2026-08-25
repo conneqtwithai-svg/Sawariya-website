@@ -1,7 +1,7 @@
 import React from 'react';
 import { motion, useScroll, useTransform } from 'framer-motion';
 import styles from './AboutHero.module.css';
-import { ParticleNetwork } from "../particle-network/ParticleNetwork";
+import FluidCursor from "../fluid-cursor/FluidCursor";
 
 export const AboutHero: React.FC = () => {
   const { scrollY } = useScroll();
@@ -11,7 +11,7 @@ export const AboutHero: React.FC = () => {
   return (
     <section className={styles.hero}>
       <div className={styles.background}>
-        <ParticleNetwork />
+        <FluidCursor />
       </div>
 
       <div className={styles.container}>

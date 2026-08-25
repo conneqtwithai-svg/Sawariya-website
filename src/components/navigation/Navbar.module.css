@@ -190,6 +190,10 @@
 }
 
 @media (max-width: 900px) {
+  .navWrapper {
+    top: 16px;
+    padding: 0 16px;
+  }
   .menu {
     display: none;
   }
@@ -198,20 +202,40 @@
   }
   .nav {
     width: 100%;
-    max-width: 480px;
+    max-width: none;
     justify-content: space-between;
+    margin: 0;
   }
   .rightSection {
     margin-left: 0;
   }
 }
 
-/* Mobile Overlay */
+@media (max-width: 480px) {
+  .navWrapper {
+    top: 12px;
+    padding: 0 12px;
+  }
+  .nav {
+    height: 56px;
+    padding: 0 8px 0 12px;
+  }
+  .logoImage {
+    width: 36px;
+    height: 36px;
+  }
+  .cta {
+    height: 40px;
+    padding: 0 16px;
+    font-size: 12px;
+  }
+}
+
 .mobileOverlay {
   position: absolute;
-  top: 80px;
-  left: 20px;
-  right: 20px;
+  top: 72px;
+  left: 16px;
+  right: 16px;
   background: rgba(18, 18, 18, 0.9);
   backdrop-filter: blur(30px);
   -webkit-backdrop-filter: blur(30px);

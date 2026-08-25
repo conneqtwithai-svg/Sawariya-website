@@ -249,26 +249,70 @@
   .grid {
     grid-template-columns: repeat(2, 1fr);
   }
-  .heading {
-    font-size: 68px;
+}
+
+@media (max-width: 1024px) {
+  .section {
+    padding: 60px 20px;
+  }
+  .cardContainer {
+    padding: 60px 30px;
+  }
+  .portfolioCard {
+    height: auto;
+    padding-bottom: 20px;
+  }
+  .cardContent {
+    height: auto;
+    padding: 24px;
+  }
+  .techStack {
+    position: static;
+    margin-top: 20px;
+    padding-left: 0;
   }
 }
 
 @media (max-width: 768px) {
   .section {
-    padding: 48px 20px;
+    padding: 40px 16px;
   }
   .cardContainer {
-    padding: 60px 24px;
+    padding: 48px 20px;
     border-radius: 24px;
   }
   .grid {
     grid-template-columns: 1fr;
+    gap: 24px;
   }
   .heading {
-    font-size: 48px;
+    font-size: clamp(34px, 10vw, 48px);
+    letter-spacing: -1px;
   }
   .word {
     -webkit-text-stroke: 1.5px rgba(255, 255, 255, 0.9);
+  }
+  .description {
+    font-size: 16px;
+    margin-top: 24px;
+  }
+  .viewAllBtn {
+    width: 100%;
+    padding: 14px;
+  }
+}
+
+@media (max-width: 480px) {
+  .cardContainer {
+    padding: 40px 16px;
+  }
+  .heading {
+    font-size: 32px;
+  }
+  .portfolioCard {
+    border-radius: 20px;
+  }
+  .imageContainer {
+    height: 220px;
   }
 }

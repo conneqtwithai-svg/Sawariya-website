@@ -8,3 +8,24 @@
   padding: 0 24px;
   overflow: hidden;
 }
+
+@media (max-width: 1024px) {
+  .section {
+    min-height: 80vh;
+    padding: 120px 24px 60px;
+  }
+}
+
+@media (max-width: 768px) {
+  .section {
+    min-height: auto;
+    padding: 100px 16px 40px;
+    display: block; /* Stack naturally */
+  }
+}
+
+@media (max-width: 480px) {
+  .section {
+    padding: 80px 12px 30px;
+  }
+}

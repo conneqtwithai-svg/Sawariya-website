@@ -63,11 +63,11 @@
   gap: 16px;
 }
 
-.logo{
-    display:block;
-    width:180px;
-    height:auto;
-    object-fit:contain;
+.logo {
+  display: block;
+  width: clamp(140px, 20vw, 180px);
+  height: auto;
+  object-fit: contain;
 }
 
 .brandDesc {
@@ -176,30 +176,60 @@
 
 @media (max-width: 1200px) {
   .mainGrid {
-    grid-template-columns: 1.5fr 1fr 1fr 1fr;
+    grid-template-columns: 2fr 1fr 1fr;
     gap: 60px 30px;
   }
 
   .socialCol {
-    grid-column: span 4;
+    grid-column: span 3;
     justify-content: center;
     margin-top: 40px;
   }
 }
 
+@media (max-width: 900px) {
+  .mainGrid {
+    grid-template-columns: 1fr 1fr;
+    gap: 60px 30px;
+  }
+
+  .brandCol {
+    grid-column: span 2;
+    align-items: center;
+    text-align: center;
+  }
+
+  .socialCol {
+    grid-column: span 2;
+  }
+}
+
 @media (max-width: 768px) {
   .footer {
-    padding: 80px 0 40px;
+    padding: 60px 0 40px;
+  }
+
+  .divider {
+    margin-bottom: 40px;
   }
 
   .mainGrid {
     grid-template-columns: 1fr;
     text-align: center;
-    gap: 48px;
+    gap: 40px;
+    margin-bottom: 60px;
   }
 
   .brandCol {
-    align-items: center;
+    grid-column: span 1;
+  }
+
+  .brandDesc {
+    max-width: 100%;
+  }
+
+  .colHeading {
+    margin-bottom: 20px;
   }
 
   .linkList {
@@ -215,6 +245,7 @@
     grid-template-columns: 1fr;
     gap: 16px;
     text-align: center;
+    padding-top: 30px;
   }
 
   .bottomCenter, .bottomRight {

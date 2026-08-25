@@ -42,8 +42,21 @@
   box-shadow: 0 10px 30px rgba(138, 180, 255, 0.3);
 }
 
-.ctaButton:hover {
-  transform: translateY(-4px) scale(1.05);
-  box-shadow: 0 15px 40px rgba(138, 180, 255, 0.5);
-  background-color: #FFFFFF;
+@media (max-width: 768px) {
+  .ctaSection {
+    padding: 60px 20px 80px;
+  }
+
+  .ctaHeading {
+    font-size: clamp(28px, 8vw, 36px);
+    line-height: 1.2;
+  }
+
+  .ctaButton {
+    height: 54px;
+    padding: 0 32px;
+    font-size: 15px;
+    width: 100%;
+    justify-content: center;
+  }
 }
