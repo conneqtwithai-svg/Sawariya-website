@@ -1,0 +1,24 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+
+  "name": "sse-website",
+
+  "main": "./worker/index.ts",
+
+  "compatibility_date": "2026-08-25",
+
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+    "not_found_handling": "single-page-application"
+  },
+
+  "d1_databases": [
+    {
+      "binding": "sse_enquiries",
+      "database_name": "sse-enquiries",
+      "database_id": "ec3f4b8c-01b7-4a3c-84fc-69bed3be66bd",
+      "migrations_dir": "./migrations"
+    }
+  ]
+}
